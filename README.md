@@ -43,7 +43,7 @@ In this section I list the data analytics projects I have done and briefly descr
 
 ### Mission 1 Title
 
-**Code:** [Notebook-File-Name.ipynb](https://github.com/calinayadiannarose-ux/PortfolioProjects/blob/main/Notebook-File-Name.ipynb)
+**Code:** [Mission 1.xlsx](Mission%201.xlsx)
 
 **Goal:** One sentence on the question this project answers.
 
