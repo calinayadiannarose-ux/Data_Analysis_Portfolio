@@ -41,7 +41,7 @@ In this section I list the data analytics projects I have done and briefly descr
 
 <!-- EDIT BEFORE PUBLISHING: Replace each project below with the real Mission projects. Copy one block for each extra project, and delete any block you don't use (also remove it from the Table of Contents). Replace YOUR-USERNAME and the file names in each Code link. -->
 
-### Project 1 Title
+### Mission 1 Title
 
 **Code:** [Notebook-File-Name.ipynb](https://github.com/calinayadiannarose-ux/PortfolioProjects/blob/main/Notebook-File-Name.ipynb)
 
