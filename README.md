@@ -45,19 +45,19 @@ In this section I list the data analytics projects I have done and briefly descr
 
 **Code:** [Mission 1.xlsx](Mission%201.xlsx)
 
-**Goal:** One sentence on the question this project answers.
+**Goal:**           One sentence on the question this project answers.
 
-**Description:** What the dataset contains and what you did, for example: data loading, data cleaning and preprocessing, exploratory data analysis (EDA), and analysing the results.
+**Description:**       What the dataset contains and what you did, for example: data loading, data cleaning and preprocessing, exploratory data analysis (EDA),                         and analysing the results.
 
-**Skills:** data cleaning, data analysis, data visualization.
+**Skills:**           data cleaning, data analysis, data visualization.
 
-**Technology:** Python, Pandas, Matplotlib.
+**Technology:**      Python, Pandas, Matplotlib.
 
-**Results:** What you found out. State one or two clear findings.
+**Results:**         What you found out. State one or two clear findings.
 
-### Project 2 Title
+### Mission 2 Title
 
-**Code:** [Queries-File-Name.sql](https://github.com/calinayadiannarose-ux/PortfolioProjects/blob/main/Queries-File-Name.sql)
+**Code:** [Mission 2.xlsx](Mission%202.xlsx)
 
 **Description:** What the dataset contains and what the queries do, for example: data cleaning, joins and aggregations.
 
@@ -65,9 +65,9 @@ In this section I list the data analytics projects I have done and briefly descr
 
 **Technology:** SQL (name the one you used, e.g. MySQL or SQL Server).
 
-### Project 3 Title
+### Mission 3 Title
 
-**Code:** [Dashboard-or-Workbook-Name](https://github.com/calinayadiannarose-ux/PortfolioProjects)
+**Code:** [Mission 3.xlsx](Mission%203%20.xlsx)
 
 **Goal:** One sentence on what the dashboard or workbook helps someone decide.
 
