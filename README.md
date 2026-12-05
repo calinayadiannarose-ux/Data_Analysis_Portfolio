@@ -39,43 +39,45 @@ This is a repository for displaying skills, sharing projects, and tracking my pr
 
 In this section I list the data analytics projects I have done and briefly describe the technology stack I used to solve each case.
 
-<!-- EDIT BEFORE PUBLISHING: Replace each project below with the real Mission projects. Copy one block for each extra project, and delete any block you don't use (also remove it from the Table of Contents). Replace YOUR-USERNAME and the file names in each Code link. -->
-
-### Mission 1 Title
+### Mission 1
 
 **Code:** [Mission 1.xlsx](Mission%201.xlsx)
 
-**Goal:**           One sentence on the question this project answers.
+**Goal:**           To clean, organize, and analyze sales data to identify important sales trends, patterns, and insights that can help in understanding business performance.
 
-**Description:**       What the dataset contains and what you did, for example: data loading, data cleaning and preprocessing, exploratory data analysis (EDA),                         and analysing the results.
+**Description:**      This project involves working with a raw sales dataset using Microsoft Excel. I imported the dataset using Power Query, examined the columns and data types, cleaned missing or incorrect values, and organized the data for analysis. I also used Excel formulas and statistical functions to answer questions and identify meaningful insights from the sales data.                       and analysing the results.
 
-**Skills:**           data cleaning, data analysis, data visualization.
+**Skills:**           Data Cleaning, Data Preprocessing, Data Analysis, Exploratory Data Analysis (EDA), Statistical Analysis, Data Interpretation.
 
-**Technology:**      Python, Pandas, Matplotlib.
+**Technology:**      Microsoft Excel, Power Query, Excel Formulas and Functions.
 
-**Results:**         What you found out. State one or two clear findings.
+**Results:**         Successfully imported, cleaned, and organized the raw sales dataset for analysis. Used statistical calculations and Excel functions to answer the given questions and identify key findings about sales performance.
 
-### Mission 2 Title
+### Mission 2
 
 **Code:** [Mission 2.xlsx](Mission%202.xlsx)
 
-**Description:** What the dataset contains and what the queries do, for example: data cleaning, joins and aggregations.
+**Description:** This project focuses on analyzing social media data provided by a social media management company. The datasets contain user posts, interactions, engagement metrics, and ratings. I imported the datasets into Microsoft Excel using Power Query, examined and cleaned the data, corrected data types, and organized the information for analysis. I then used Excel formulas, statistical functions, and calculations to answer the given questions and derive insights from the data.
 
-**Skills:** Joins, Aggregate Functions, Data Cleaning, Creating Views.
+**Skills:** Microsoft Excel, Power Query, Excel Formulas and Functions.
 
-**Technology:** SQL (name the one you used, e.g. MySQL or SQL Server).
+**Technology:** SQL (MySQL).
 
-### Mission 3 Title
+**Results:**    Successfully imported, cleaned, and organized multiple social media datasets for analysis. Analyzed user interactions, engagement metrics, and ratings to identify patterns and generate insights about social media activity and user engagement.
+
+### Mission 3
 
 **Code:** [Mission 3.xlsx](Mission%203%20.xlsx)
 
-**Goal:** One sentence on what the dashboard or workbook helps someone decide.
+**Goal:** To analyze data science job listings using SQL to identify salary trends, job opportunities, employment types, experience levels, and company locations.
 
-**Description:** What data you used and what the dashboard or spreadsheet shows.
+**Description:** This project focuses on analyzing a dataset containing data science job listings, including job titles, salaries, company locations, work settings, employment types, and experience levels. I imported the dataset into MySQL, examined and managed the records, and performed data cleaning by correcting inconsistent employment types and updating missing or unknown job titles. I then used SQL queries, filtering, aggregate functions, and conditional statements to extract relevant information and answer questions about the data science job market.
 
-**Skills:** data visualization, dashboards, data modelling.
+**Skills:** SQL Querying, Data Cleaning, Data Manipulation, Data Filtering, Data Aggregation, Data Analysis, Database Management.
 
-**Technology:** Power BI or Excel.
+**Technology:** MySQL, MySQL Workbench.
+
+**Results:** Successfully cleaned and analyzed the data science job listings dataset using SQL. Retrieved job titles and corresponding salaries, identified senior-level and remote job opportunities, calculated average salaries by job title, and corrected inconsistent or missing records to improve data accuracy.
 
 ## Work Experience
 
@@ -95,5 +97,5 @@ Data Analyst - Mission Ready HQ (August 2024)
 
 ## Contact
 
-- LinkedIn: [your LinkedIn link here, or delete this line]
+- LinkedIn: www.linkedin.com/in/dianna-calinaya-825340454
 - Email: diannarosecalinaya@gmail.com
