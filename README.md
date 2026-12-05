@@ -45,7 +45,7 @@ In this section I list the data analytics projects I have done and briefly descr
 
 **Description:**      This project involves working with a raw sales dataset using Microsoft Excel. I imported the dataset using Power Query, examined the columns and data types, cleaned missing or incorrect values, and organized the data for analysis. I also used Excel formulas and statistical functions to answer questions and identify meaningful insights from the sales data.
 
-**Skills:**           Data Cleaning, Data Preprocessing, Data Analysis, Exploratory Data Analysis (EDA), Statistical Analysis, Data Interpretation.
+**Skills:**           Data Cleaning, Data Preprocessing, Data Analysis, Exploratory Data Analysis (EDA), Statistical Analysis.
 
 **Technology:**      Microsoft Excel, Power Query, Excel Formulas and Functions.
 
