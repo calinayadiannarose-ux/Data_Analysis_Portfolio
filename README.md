@@ -99,3 +99,4 @@ Data Analyst - Mission Ready HQ (August 2024)
 
 - LinkedIn: www.linkedin.com/in/dianna-calinaya-825340454
 - Email: diannarosecalinaya@gmail.com
+- Telephone: 022 457 1015
