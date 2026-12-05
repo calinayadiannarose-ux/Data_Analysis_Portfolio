@@ -57,6 +57,8 @@ In this section I list the data analytics projects I have done and briefly descr
 
 **Code:** [Mission 2.xlsx](Mission%202.xlsx)
 
+**Goal:** To examine and analyze social media data to understand user engagement, post interactions, and ratings, and identify meaningful patterns and insights from the dataset.
+
 **Description:** This project focuses on analyzing social media data provided by a social media management company. The datasets contain user posts, interactions, engagement metrics, and ratings. I imported the datasets into Microsoft Excel using Power Query, examined and cleaned the data, corrected data types, and organized the information for analysis. I then used Excel formulas, statistical functions, and calculations to answer the given questions and derive insights from the data.
 
 **Skills:** Data Cleaning, Data Analysis, Statistical Analysis
