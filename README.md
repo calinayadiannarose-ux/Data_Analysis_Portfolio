@@ -45,7 +45,7 @@ In this section I list the data analytics projects I have done and briefly descr
 
 **Goal:**           To clean, organize, and analyze sales data to identify important sales trends, patterns, and insights that can help in understanding business performance.
 
-**Description:**      This project involves working with a raw sales dataset using Microsoft Excel. I imported the dataset using Power Query, examined the columns and data types, cleaned missing or incorrect values, and organized the data for analysis. I also used Excel formulas and statistical functions to answer questions and identify meaningful insights from the sales data.                       and analysing the results.
+**Description:**      This project involves working with a raw sales dataset using Microsoft Excel. I imported the dataset using Power Query, examined the columns and data types, cleaned missing or incorrect values, and organized the data for analysis. I also used Excel formulas and statistical functions to answer questions and identify meaningful insights from the sales data.
 
 **Skills:**           Data Cleaning, Data Preprocessing, Data Analysis, Exploratory Data Analysis (EDA), Statistical Analysis, Data Interpretation.
 
