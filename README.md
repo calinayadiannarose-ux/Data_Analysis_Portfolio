@@ -59,9 +59,9 @@ In this section I list the data analytics projects I have done and briefly descr
 
 **Description:** This project focuses on analyzing social media data provided by a social media management company. The datasets contain user posts, interactions, engagement metrics, and ratings. I imported the datasets into Microsoft Excel using Power Query, examined and cleaned the data, corrected data types, and organized the information for analysis. I then used Excel formulas, statistical functions, and calculations to answer the given questions and derive insights from the data.
 
-**Skills:** Microsoft Excel, Power Query, Excel Formulas and Functions.
+**Skills:** Data Cleaning, Data Analysis, Statistical Analysis
 
-**Technology:** SQL (MySQL).
+**Technology:** Microsoft Excel, Power Query, Excel Formulas and Functions.
 
 **Results:**    Successfully imported, cleaned, and organized multiple social media datasets for analysis. Analyzed user interactions, engagement metrics, and ratings to identify patterns and generate insights about social media activity and user engagement.
 
